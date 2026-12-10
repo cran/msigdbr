@@ -1,14 +1,14 @@
-5a8a3d302a420df81979a937e8a04c09 *DESCRIPTION
+489c8763edecb030c058139071149efe *DESCRIPTION
 6168e59930b59fe01424602d31c9609d *LICENSE
 a91cc46abbc8506c0c54c59619f1ccbe *NAMESPACE
-88c66a455c4b32f076679d96afaee71a *NEWS.md
-01bd6f7fa8dad62b43b739c25f7abe09 *R/msigdbr-collections.R
+4b3a60c62227899af8e376de8d085c8c *NEWS.md
+ea1ab9402b309cbc5be4c86ea22b6979 *R/msigdbr-collections.R
 dcf8039fbb14ee2d2569453017673ce4 *R/msigdbr-package.R
 a7db755e4cc808124f6e3c2a5e7ae6e6 *R/msigdbr-species.R
 9591e3aed420533db2e9305f10ef76be *R/msigdbr.R
-ff7c21bb13876910a71b5afed3d24d56 *R/utils.R
+d497aa2d5591e0cf0b1f95167ca85a8f *R/utils.R
 b9943af2988bb9e5eb2af09727a9ca5d *README.md
-21c9401b8c07f38d762ade4612fc4ffe *build/partial.rdb
+29cf7d47d34a2b0e7ae0e2046f2d132b *build/partial.rdb
 391f696f961e28914508628a7af31b74 *man/figures/lifecycle-deprecated.svg
 691b1eb2aec9e1bec96b79d11ba5e631 *man/figures/lifecycle-experimental.svg
 ed42e3fbd7cc30bc6ca8fa9b658e24a8 *man/figures/lifecycle-stable.svg
@@ -20,4 +20,5 @@ ea8af0031382963e7766a43ceb1357c9 *man/msigdbr_collections.Rd
 b70f343a667502cb5a63b9a92d047e73 *tests/testthat.R
 a0a1826bea8316a36532b6c9caeda9fd *tests/testthat/test-msigdbr-collections.R
 be084b64f0f6e6deee8adb35e4d0048c *tests/testthat/test-msigdbr-species.R
-c13a3a450bf7971ebad8c522e51de1d1 *tests/testthat/test-msigdbr.R
+d951a7d6cd43b37163ab768fae10d157 *tests/testthat/test-msigdbr.R
+ad6e8a345076c04fe0b1244db2d11861 *tests/testthat/test-utils.R
